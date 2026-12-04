@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios y Mentorías | Fernando Garzón</title>
+    
+    <!-- CSS de Bootstrap 5 (Misma versión y estructura que index.html) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Iconos de Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.3/umd/popper.min.js" integrity="sha384-vFJXuSJphROIrBnz7yo7oB41mKfc8JzQZiCq4NCceLEaO4IHwicKwpJf9c9IpFgh" crossorigin="anonymous"></script>
+
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/js/bootstrap.min.js" integrity="sha384-alpBpkh1PFOepccYVYDB4do5UnbKysX5WZXm3XxPqe5iKTfUKjNkCk9SaVuEZflJ" crossorigin="anonymous"></script>
+
+    <style>
+        :root {
+            --bs-primary: #0096CC;
+            --bs-primary-rgb: 0, 150, 204;
+        }
+
+        .text-primary {
+            color: #0096CC !important;
+        }
+
+        .bg-primary {
+            background-color: #0096CC !important;
+        }
+
+        .border-primary {
+            border-color: #0096CC !important;
+        }
+
+        .btn-primary {
+            background-color: #0096CC;
+            border-color: #0096CC;
+            color: #fff;
+        }
+
+        .btn-primary:hover, .btn-primary:focus, .btn-primary:active {
+            background-color: #007aa6 !important;
+            border-color: #007aa6 !important;
+            color: #fff !important;
+        }
+
+        .btn-outline-primary {
+            color: #0096CC;
+            border-color: #0096CC;
+        }
+
+        .btn-outline-primary:hover {
+            background-color: #0096CC;
+            border-color: #0096CC;
+            color: #fff;
+        }
+
+        section {
+            padding: 60px 0;
+        }
+
+        .overlay {
+            background: linear-gradient(rgba(15, 23, 42, 0.0), rgba(15, 23, 42, 0.0)), 
+                        url('overlay.jpg') no-repeat center center;
+            background-size: cover;
+        }
+
+        .pricing-card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .12) !important;
+        }
+
+        /* Estilos para Cards con Imagen Overlay en "¿En qué te puedo ayudar?" */
+        .pillar-overlay-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 0.75rem;
+            min-height: 270px;
+            background-color: #0f172a;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .pillar-overlay-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 0.75rem 1.5rem rgba(0, 150, 204, 0.22) !important;
+        }
+
+        .pillar-overlay-card .card-bg-img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.35;
+            transition: transform 0.4s ease, opacity 0.3s ease;
+        }
+
+        .pillar-overlay-card:hover .card-bg-img {
+            transform: scale(1.06);
+            opacity: 0.45;
+        }
+
+        .pillar-overlay-card .card-gradient-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(15, 23, 42, 0.4) 0%, rgba(15, 23, 42, 0.5) 100%);
+        }
+
+        .pillar-overlay-card .card-body {
+            position: relative;
+            z-index: 2;
+        }
+
+        .icon-circle-overlay {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: rgba(0, 150, 204, 0.22);
+            border: 1px solid rgba(0, 150, 204, 0.55);
+            color: #38bdf8;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+        }
+    </style>
+</head>
+<body class="bg-light text-dark">
+
+    <!-- Barra de Navegación (Consistente con index.html) -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-transparent pt-4">
+        <div class="container">
+            <a class="navbar-brand text-dark" href="index.html"><b>Fernando Garzón</b> &raquo; soluciones</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                    	<a class="nav-link dropdown-toggle text-secondary" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Acerca de mí
+			</a>
+			<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+			  <a class="dropdown-item" href="index.html#habilidades">Investigación</a>
+			  <a class="dropdown-item" href="index.html#publicaciones">Publicaciones</a>
+			</div>
+                    	
+                    </li>
+                    <li class="nav-item"><a class="nav-link text-secondary" href="servicios.html">Servicios &amp; Tutoría</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero / Presentación de Servicios -->
+    <section class="bg-white border-bottom">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Columna Izquierda: Foto de Perfil -->
+<!--                <div class="col-lg-3 col-md-4 text-center mb-4 mb-lg-0">-->
+<!--                    <img src="me.jpg" class="rounded-circle img-thumbnail shadow-sm" style="width: 250px; height: 250px; object-fit: cover;" alt="Fernando Garzón">-->
+<!--                    <div class="mt-3">-->
+<!--                        <a href="https://www.youtube.com/@FernandoGarz%C3%B3n" target="_blank" class="btn btn-outline-danger btn-sm">-->
+<!--                            <i class="bi bi-youtube me-1"></i>+1,400 Suscriptores-->
+<!--                        </a>-->
+<!--                    </div>-->
+<!--                </div>-->
+
+                <!-- Columna Derecha: Propuesta de Valor -->
+                <div class="col-lg-12 col-md-12">
+                    <span class="badge bg-primary mb-2">Mentoría Técnica, Consultoría & Clases 1 a 1</span>
+                    <h1 class="display-5 fw-bold mb-3">¿Atrapado con tu código, materia o tesis?</h1>
+                    <p class="lead text-muted">
+                        Asesoría técnica especializada y clases particulares para estudiantes de <strong>Universidad y Posgrado</strong>, investigadores e ingenieros.
+                    </p>
+                    <p style="text-align: justify;">
+                        Pasa de errores de compilación, simulaciones lentas o divergentes y dudas teóricas a resultados validados y listos para publicar. Te acompaño en el desarrollo y optimización de solvers científicos (Fortran, C++, Python, CUDA), métodos numéricos y regularización en matemáticas, física y computación universitaria.
+                    </p>
+                    <div class="d-flex flex-wrap gap-2 mt-4">
+                        <a href="#servicios-detalle" class="btn btn-primary px-4">
+                            <i class="bi bi-layers me-2"></i>Explorar Servicios
+                        </a>
+                        <a href="#planes" class="btn btn-outline-primary px-4">
+                            <i class="bi bi-tag me-2"></i>Ver Tarifas y Paquetes
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 2: Pilares Técnicos y Académicos con Imagen Overlay -->
+    <section id="servicios-detalle" class="bg-light border-bottom">
+        <div class="container">
+            <h2 class="fw-bold text-center mb-2">¿En qué te puedo ayudar?</h2>
+            <p class="text-center text-muted mb-5">Soluciones integrales que combinan rigor matemático-físico con programación científica de alto rendimiento.</p>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                
+                <!-- Servicio 1: Debugging en Vivo -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm text-white pillar-overlay-card">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" class="card-bg-img" alt="Debugging y revisión de código">
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-body p-4 d-flex flex-column justify-content-between">
+                            <div class="icon-circle-overlay mb-3">
+                                <i class="bi bi-bug-fill"></i>
+                            </div>
+                            <div>
+                                <h5 class="card-title fw-bold text-white mb-2">Debugging & Code Review en Vivo</h5>
+                                <p class="card-text small text-light opacity-75 mb-0">
+                                    Revisión exhaustiva de tu código en <strong>C++, Fortran, Python o CUDA</strong>. Identificamos y corregimos errores de segmentación (segfaults), fugas de memoria y fallos lógicos que detienen tu avance.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Servicio 2: Optimización y HPC -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm text-white pillar-overlay-card">
+                        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" class="card-bg-img" alt="Hardware y computación de alto rendimiento">
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-body p-4 d-flex flex-column justify-content-between">
+                            <div class="icon-circle-overlay mb-3">
+                                <i class="bi bi-cpu-fill"></i>
+                            </div>
+                            <div>
+                                <h5 class="card-title fw-bold text-white mb-2">Optimización de Código & HPC</h5>
+                                <p class="card-text small text-light opacity-75 mb-0">
+                                    Reduce tus tiempos de simulación de días a horas. Auditoría de rendimiento (profiling), refactorización de código legado, gestión eficiente de memoria y paralelización en CPU (<strong>OpenMP</strong>) o GPU (<strong>NVIDIA CUDA</strong>).
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Servicio 3: Métodos Numéricos y Simulaciones -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm text-white pillar-overlay-card">
+                        <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=80" class="card-bg-img" alt="Mallas numéricas y simulaciones">
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-body p-4 d-flex flex-column justify-content-between">
+                            <div class="icon-circle-overlay mb-3">
+                                <i class="bi bi-grid-3x3-gap-fill"></i>
+                            </div>
+                            <div>
+                                <h5 class="card-title fw-bold text-white mb-2">Métodos Numéricos & Validación</h5>
+                                <p class="card-text small text-light opacity-75 mb-0">
+                                    Implementación desde cero y análisis de estabilidad y convergencia en diferencias finitas, volúmenes finitos o métodos de partículas (SPH). Validamos que tus simulaciones tengan sentido físico y matemático.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Servicio 4: Apoyo en Tesis y Publicaciones -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm text-white pillar-overlay-card">
+                        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" class="card-bg-img" alt="Investigación y tesis de posgrado">
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-body p-4 d-flex flex-column justify-content-between">
+                            <div class="icon-circle-overlay mb-3">
+                                <i class="bi bi-mortarboard-fill"></i>
+                            </div>
+                            <div>
+                                <h5 class="card-title fw-bold text-white mb-2">Mentoría de Tesis & Posgrado</h5>
+                                <p class="card-text small text-light opacity-75 mb-0">
+                                    Acompañamiento estratégico para tu tesis de licenciatura, maestría o doctorado: arquitectura de datos, visualización científica (ParaView, gnuplot) y estructuración de la metodología computacional para artículos.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Servicio 5: Clases de Matemáticas y Física -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm text-white pillar-overlay-card">
+                        <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=800&q=80" class="card-bg-img" alt="Ecuaciones de matemáticas y física">
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-body p-4 d-flex flex-column justify-content-between">
+                            <div class="icon-circle-overlay mb-3">
+                                <i class="bi bi-calculator-fill"></i>
+                            </div>
+                            <div>
+                                <h5 class="card-title fw-bold text-white mb-2">Clases de Matemáticas & Física</h5>
+                                <p class="card-text small text-light opacity-75 mb-0">
+                                    Regularización personalizada 1 a 1 a nivel universitario en Cálculo Diferencial e Integral, Álgebra Lineal, Ecuaciones Diferenciales (EDO/EDP), Mecánica Clásica, Electromagnetismo y Dinámica de Fluidos.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Servicio 6: Programación Científica desde Cero -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm text-white pillar-overlay-card">
+                        <img src="https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=800&q=80" class="card-bg-img" alt="Terminal Linux y programación científica">
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-body p-4 d-flex flex-column justify-content-between">
+                            <div class="icon-circle-overlay mb-3">
+                                <i class="bi bi-terminal-fill"></i>
+                            </div>
+                            <div>
+                                <h5 class="card-title fw-bold text-white mb-2">Programación & Entorno Linux</h5>
+                                <p class="card-text small text-light opacity-75 mb-0">
+                                    Aprende a programar algoritmos científicos desde cero, estructurar proyectos profesionales, compilar en Linux, automatizar análisis de datos con Python y documentar resultados en LaTeX.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Banner Intermedio (Con la clase .overlay de index.html) -->
+    <section class="bg-light border-bottom overlay">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4 text-white">Manejo de herramientas de alta especialización</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-10">
+                    <span class="badge bg-secondary p-3 m-1 fs-6">Fortran</span>
+                    <span class="badge bg-secondary p-3 m-1 fs-6">C / C++</span>
+                    <span class="badge bg-secondary p-3 m-1 fs-6">Python</span>
+                    <span class="badge bg-secondary p-3 m-1 fs-6">NVIDIA CUDA</span>
+                    <span class="badge bg-secondary p-3 m-1 fs-6">OpenMP</span>
+                    <span class="badge bg-secondary p-3 m-1 fs-6">CFD & MHD</span>
+                    <span class="badge bg-secondary p-3 m-1 fs-6">Linux & ParaView</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: Matriz de Tarifas y Esquemas de Cobro -->
+    <section id="planes" class="bg-white border-bottom">
+        <div class="container">
+            <h2 class="fw-bold text-center mb-2">Esquemas de Cobro y Paquetes</h2>
+            <p class="text-center text-muted mb-5">Elige la modalidad que mejor se adapte a tus clases universitarias, tesis o proyecto de optimización.</p>
+
+            <!-- Primera Fila: 4 Planes de Clases y Mentoría -->
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+                <!-- Plan 1: Clase Individual -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm bg-light pricing-card">
+                        <div class="card-body d-flex flex-column p-4">
+                            <div class="mb-2">
+                                <span class="badge bg-secondary">Universidad</span>
+                            </div>
+                            <h5 class="card-title fw-bold text-dark">Clase Individual</h5>
+                            <p class="small text-muted">Ideal para dudas puntuales de matemáticas, física o programación básica.</p>
+                            <div class="my-3">
+                                <span class="h3 fw-bold text-primary">$300</span>
+                                <span class="text-muted small">MXN / hr</span>
+                                <div class="small text-secondary">($16 USD /hr)</div>
+                            </div>
+                            <ul class="list-unstyled small text-secondary mb-4 flex-grow-1">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>1 sesión de 60 minutos 1 a 1 via Google Meet.</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Preparación rápida para exámenes.</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Resolución de ejercicios paso a paso.</li>
+                            </ul>
+                            <a href="#contacto-agenda" class="btn btn-outline-primary btn-sm w-100 mt-auto">Reservar Clase</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan 2: Bono de Semestre -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm bg-light pricing-card">
+                        <div class="card-body d-flex flex-column p-4">
+                            <div class="mb-2">
+                                <span class="badge bg-secondary">Universidad</span>
+                            </div>
+                            <h5 class="card-title fw-bold text-dark">Bono de Semestre Clases Individuales</h5>
+                            <p class="small text-muted">Paquetes prepagados de 5 o 10 horas para materias filtro o proyectos.</p>
+                            <div class="my-3">
+                                <span class="h4 fw-bold text-primary">$1,200 – $2,500</span>
+                                <span class="text-muted small">MXN</span>
+                                <div class="small text-secondary">5 hrs o 10 hrs ($62 – $128 USD)</div>
+                            </div>
+                            <ul class="list-unstyled small text-secondary mb-4 flex-grow-1">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>Ahorro del 15% al 20%</strong> vs hora suelta.</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Vigencia flexible de 90 días.</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Material de apoyo.</li>
+                            </ul>
+                            <a href="#contacto-agenda" class="btn btn-outline-primary btn-sm w-100 mt-auto">Solicitar Bono</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan 3: Suscripción Mensual / Sprint de Tesis (Destacado) -->
+                <div class="col">
+                    <div class="card h-100 border-primary shadow bg-white pricing-card" style="border-width: 2px;">
+                        <div class="card-body d-flex flex-column p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-primary">Más Popular</span>
+                                <span class="small text-muted">Univ. / Posgrado</span>
+                            </div>
+                            <h5 class="card-title fw-bold text-dark">Suscripción / Tutoría</h5>
+                            <p class="small text-muted">Acompañamiento mensual continuo o tutoría de avance para tu tesis.</p>
+                            <div class="my-3">
+                                <span class="h3 fw-bold text-primary">$2,500 – $3,000</span>
+                                <span class="text-muted small">MXN / mes (según nivel)</span>
+                                <div class="small text-secondary">($127 – $152 USD según nivel)</div>
+                            </div>
+                            <ul class="list-unstyled small text-secondary mb-4 flex-grow-1">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>4 sesiones de 60 min al mes (1/semana) via Google Meet.</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>Soporte por Telegram</strong> para dudas rápidas entre clases.</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Revisión continua de código y avances.</li>
+                            </ul>
+                            <a href="#contacto-agenda" class="btn btn-primary btn-sm w-100 mt-auto">Elegir Plan Mensual</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan 4: Sesión de Desbloqueo / Debugging -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm bg-light pricing-card">
+                        <div class="card-body d-flex flex-column p-4">
+                            <div class="mb-2">
+                                <span class="badge bg-dark">Posgrado & Debug</span>
+                            </div>
+                            <h5 class="card-title fw-bold text-dark">Sesión de Desbloqueo</h5>
+                            <p class="small text-muted">Debugging en vivo via Google Meet, métodos numéricos avanzados y revisión de código.</p>
+                            <div class="my-3">
+                                <span class="h3 fw-bold text-primary">$650 </span>
+                                <span class="text-muted small">MXN / hr</span>
+                                <div class="small text-secondary">($33 USD / hr)</div>
+                            </div>
+                            <ul class="list-unstyled small text-secondary mb-4 flex-grow-1">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Revisión previa de tu repositorio/código.</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Solución de bugs y estabilidad numérica.</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Grabación de la sesión incluida.</li>
+                            </ul>
+                            <a href="#contacto-agenda" class="btn btn-outline-primary btn-sm w-100 mt-auto">Agendar Desbloqueo</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Tarjetas Especiales: Consultoría de Optimización/Paralelización y Grupos de Estudio -->
+            <div class="row g-4 mt-2">
+                <!-- Consultoría de Alto Valor -->
+                <div class="col-lg-6">
+                    <div class="card h-100 border-0 shadow-sm bg-light">
+                        <div class="card-body p-4 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="badge bg-primary">Consultoría Especializada</span>
+                                    <span class="fw-bold text-primary">$6,000+ MXN <small class="text-muted fw-normal">(Cotización por proyecto)</small></span>
+                                </div>
+                                <h5 class="fw-bold text-dark">Auditoría de Optimización & Paralelización (CPU/GPU)</h5>
+                                <p class="small text-muted mb-3">
+                                    Para investigadores, laboratorios o empresas que necesitan reducir drásticamente los tiempos de ejecución de sus simulaciones. Incluye profiling, refactorización crítica de memoria, paralelización con OpenMP/CUDA y documentación técnica de mejoras.
+                                </p>
+                            </div>
+                            <div>
+                                <a href="#contacto-agenda" class="btn btn-outline-primary btn-sm">Solicitar Cotización de Proyecto</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grupos de Estudio -->
+                <div class="col-lg-6">
+                    <div class="card h-100 border-0 shadow-sm bg-light">
+                        <div class="card-body p-4 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="badge bg-secondary">Modalidad Grupal</span>
+                                    <span class="fw-bold text-primary">$200 MXN <small class="text-muted fw-normal">/ persona por hora</small></span>
+                                </div>
+                                <h5 class="fw-bold text-dark"><i class="bi bi-people-fill text-primary me-2"></i>Grupos de Estudio Universitarios</h5>
+                                <p class="small text-muted mb-3">
+                                    ¿Tú y tus compañeros están cursando la misma materia (Ecuaciones Diferenciales, Cálculo, Física o Programación)? Armen un grupo de <strong>3 a 4 alumnos</strong> y dividan el costo de la sesión mientras resuelven sus dudas en equipo.
+                                </p>
+                            </div>
+                            <div>
+                                <a href="#contacto-agenda" class="btn btn-outline-primary btn-sm">Organizar Grupo de Estudio</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Sección: Proceso de Agendamiento y Reglas -->
+    <section id="contacto-agenda" class="bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Columna Izquierda: Cómo funciona y Políticas -->
+                <div class="col-lg-6">
+                    <h3 class="fw-bold h4 mb-4 text-dark border-bottom pb-2">¿Cómo agendar tu sesión?</h3>
+                    
+                    <div class="d-flex mb-3">
+                        <div class="me-3 fs-4 text-primary"><i class="bi bi-1-circle-fill"></i></div>
+                        <div>
+                            <h6 class="fw-bold mb-1">Envía tu tema, dudas o código</h6>
+                            <p class="small text-muted">Cuéntame qué materia estás cursando o comparte el enlace de tu repositorio/error antes de la sesión para llegar preparado y aprovechar cada minuto.</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex mb-3">
+                        <div class="me-3 fs-4 text-primary"><i class="bi bi-2-circle-fill"></i></div>
+                        <div>
+                            <h6 class="fw-bold mb-1">Reserva tu horario</h6>
+                            <p class="small text-muted">Selecciona el día y la hora para verificar disponibilidad. Las sesiones se confirman mediante pago previo (transferencia bancaria en México o PayPal internacional).</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex mb-4">
+                        <div class="me-3 fs-4 text-primary"><i class="bi bi-3-circle-fill"></i></div>
+                        <div>
+                            <h6 class="fw-bold mb-1">Sesión práctica en vivo</h6>
+                            <p class="small text-muted">Nos conectamos por Zoom o Google Meet con notas digitales y entorno de programación en vivo. Recibes la grabación y el código comentado al finalizar.</p>
+                        </div>
+                    </div>
+
+                    <div class="card border-0 bg-white shadow-sm p-3">
+                        <h6 class="fw-bold small text-uppercase text-secondary mb-2"><i class="bi bi-info-circle text-primary me-1"></i>Lineamientos Académicos</h6>
+                        <ul class="small text-muted mb-0 ps-3">
+                            <li class="mb-1"><strong>Integridad académica:</strong> No resuelvo exámenes en tiempo real ni hago tareas completas por el alumno; te enseño a resolverlos y depurar tu propio código.</li>
+                            <li><strong>Reagendación:</strong> Todo cambio de horario debe notificarse con al menos 24 horas de anticipación.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Tarjeta de Contacto Directo -->
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm bg-white h-100 p-4">
+                        <h3 class="fw-bold h4 mb-3 text-dark border-bottom pb-2">Contacto Directo</h3>
+                        <p class="text-muted small mb-4">
+                            ¿Tienes dudas sobre qué paquete te conviene o necesitas una cotización para un proyecto específico de simulación u optimización? Escríbeme y agenda directamente:
+                        </p>
+
+                        <div class="d-grid gap-3">
+                            <a href="mailto:famog@ier.unam.mx" class="btn btn-primary py-2">
+                                <i class="bi bi-envelope me-2"></i>Enviar Correo Electrónico
+                            </a>
+                            <a href="https://www.youtube.com/@FernandoGarz%C3%B3n" target="_blank" class="btn btn-outline-secondary py-2">
+                                <i class="bi bi-youtube text-danger me-2"></i>Visitar Canal de YouTube
+                            </a>
+                        </div>
+
+                        <div class="mt-auto pt-4 text-center">
+                            <small class="text-muted">Atención en Español • Modalidad 100% Online</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Idéntico a index.html) -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-0 small">&copy; 2026 Fernando Garzón. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JS de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
